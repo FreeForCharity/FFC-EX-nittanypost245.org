@@ -234,6 +234,14 @@ const Footer: React.FC = () => {
             className="underline hover:text-[#FFD700] transition-colors"
           >
             Free For Charity
+          </a>
+          {' | '}
+          <a
+            href="https://github.com/FreeForCharity/FFC-EX-nittanypost245.org#manage-this-site"
+            rel="noopener"
+            className="underline hover:text-[#FFD700] transition-colors"
+          >
+            Manage this site
           </a>{' '}
           |{' '}
           <a
