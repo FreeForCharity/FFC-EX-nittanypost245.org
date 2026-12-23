@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Cookie Policy | Free For Charity',
-  description: 'Cookie Policy for Free For Charity website',
+  title: 'Cookie Policy | Nittany American Legion Post 245',
+  description: 'Cookie Policy for Nittany American Legion Post 245 website',
 }
 
 // Update this date when the policy changes
